@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local virtual environments
+.venv/
+venv/
+
+# Matplotlib and other local caches
+.cache/
+
+# Keep experiment outputs tracked for this small reproducible demo.
